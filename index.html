@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>김하경 · Developer</title>
-<meta name="description" content="공장에서 일하다 개발자가 된 김하경의 포트폴리오">
+<meta name="description" content="제조 현장 경험을 바탕으로 설비 데이터를 다루는 개발자 김하경의 포트폴리오">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
@@ -332,17 +332,55 @@
   .tn{animation:tn 4s ease-in-out infinite}.tn.b{animation-delay:.35s}.tn.c{animation-delay:.7s}
   @keyframes tn{0%,100%{opacity:.35}30%,70%{opacity:1}}
 
+  /* ===== 디자인 보강 ===== */
+  #about{position:relative;z-index:5;margin-top:-34px;border-radius:34px 34px 0 0;background:linear-gradient(180deg,var(--cream) 70%,rgba(244,243,231,0))}
+  .about-lede{font-size:clamp(34px,6vw,66px);line-height:1.18;letter-spacing:-.035em}
+  .car{max-width:1000px;margin:84px auto 0}
+  .car-top{display:grid;grid-template-columns:79fr 59fr;gap:3px;font-size:15px;color:var(--forest-soft);margin-bottom:12px}
+  .car-top b{color:var(--forest);font-weight:700;margin-left:4px}
+  .car-bar{display:grid;grid-template-columns:8fr 33fr 38fr 6fr 17fr 3fr 33fr;gap:3px;height:26px}
+  .car-bar i{transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.16,1,.3,1);border-radius:4px;background:var(--k)}
+  .car .a{--k:#c5d3b2}.car .b{--k:#a6bd8d}.car .c{--k:#7fa062}.car .d{--k:#4a7733}.car .e{--k:#d3dd5d}
+  .car-bar .gap{background:repeating-linear-gradient(90deg,var(--line) 0 3px,transparent 3px 7px);height:2px;align-self:center;border-radius:0}
+  .car.in .car-bar i{transform:none}
+  .car-bar i:nth-child(2){transition-delay:.12s}.car-bar i:nth-child(3){transition-delay:.24s}.car-bar i:nth-child(4){transition-delay:.36s}.car-bar i:nth-child(5){transition-delay:.44s}.car-bar i:nth-child(6){transition-delay:.54s}.car-bar i:nth-child(7){transition-delay:.6s}
+  .car-list{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:30px}
+  .car-list li{border-top:4px solid var(--k);padding-top:14px}
+  .car-list span{display:block;font-size:13.5px;color:var(--forest-soft)}
+  .car-list strong{display:block;font-size:17px;line-height:1.4;margin:6px 0 5px;word-break:keep-all}
+  .car-list em{font-style:normal;font-size:14.5px;color:var(--forest-soft);line-height:1.5;display:block;word-break:keep-all}
+  #work{background:#0c150e;color:#f3f6e8;padding-bottom:140px}
+  #work .sec-head{text-align:left;margin-bottom:48px}
+  #work .sec-head h2{color:#fff}#work .sec-head p{color:#c3d0b5;margin-left:0}
+  .works{border:0;display:grid;gap:26px}
+  .work{grid-template-columns:1.15fr 1fr;gap:0;padding:0;border:1px solid #2c4131;border-radius:26px;overflow:hidden;background:#16241a;position:sticky;top:84px;min-height:430px;box-shadow:0 -18px 40px rgba(6,11,7,.55)}
+  .work:nth-child(2){top:98px}.work:nth-child(3){top:112px}.work:nth-child(4){top:126px}
+  .work svg{height:100%;border-radius:0;background:#101b13;padding:26px}
+  .work>div{padding:44px 46px;align-self:center}
+  .work .ptag{color:#d3dd5d}.work h3{color:#fff;font-size:clamp(26px,3.2vw,38px)}
+  .work p{color:#d5dfca}.work li{color:#e6eed8}.work li::before{background:#d3dd5d}
+  .sk{border-top:1px solid var(--line)}
+  .sk>div{display:grid;grid-template-columns:260px 1fr;gap:30px;padding:28px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .sk dt{font-size:22px;font-weight:700;letter-spacing:-.02em}
+  .sk dd{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:18px;color:var(--forest-soft)}
+  .mes li{transition:padding-left .3s,color .3s}.mes li:hover{padding-left:10px;color:var(--accent-deep)}
+
   @media(max-width:860px){
     .stage3 .hero{justify-content:flex-end;padding-bottom:96px}
     .pin3::after{background:linear-gradient(0deg,rgba(12,21,14,.96) 0,rgba(12,21,14,.86) 34%,rgba(12,21,14,0) 62%)}
     .cap3{left:22px;right:22px;width:auto;top:auto;bottom:44px;transform:translateY(var(--dy,0px))}
     .cap3 p{margin-top:12px;font-size:16px}
     .rail3{right:6px;top:38%}.rail3 button span{display:none}
-    .work{grid-template-columns:1fr;gap:22px;padding:34px 0}
+    .work{grid-template-columns:1fr;position:relative;top:0!important;min-height:0}
+    .work svg{height:auto;padding:16px}.work>div{padding:26px 24px 32px}
+    .car{margin-top:56px}.car-list{grid-template-columns:1fr;gap:0;margin-top:22px}
+    .car-list li{border-top:0;border-left:5px solid var(--k);padding:4px 0 4px 16px;margin-bottom:18px}
+    .sk>div{grid-template-columns:1fr;gap:8px;padding:22px 0}.sk dd{font-size:16.5px}
     .stats{grid-template-columns:repeat(2,1fr)}
     .route-line{left:22px}
     .stop{grid-template-columns:44px 1fr;gap:0}
     .stop .pin{grid-column:1;align-items:flex-start;top:74px}
+    .stop .yr{writing-mode:vertical-rl;padding:9px 3px;margin-left:-3px}
     .stop .side,.stop .side.r{grid-column:2;text-align:left;padding:0 0 0 14px;position:static}
     .stop .tags,.stop .side.r .tags{justify-content:flex-start}
     .shots,.shots.r{grid-column:2;align-items:flex-start;padding:22px 0 0 14px}
@@ -359,6 +397,7 @@
     .ticket{flex-direction:row;gap:10px;padding:16px}
     .ticket .pl{font-size:16px}
   }
+  @media(max-width:430px){.nav-links a{display:none}.nav{padding:0 14px}.stage3 .hero .eyebrow{text-shadow:0 1px 10px #0c150e,0 0 4px #0c150e}}
   @media(prefers-reduced-motion:reduce){*{animation:none!important}.reveal,.shot{opacity:1;transform:none}}
 </style>
 </head>
@@ -371,7 +410,7 @@
     <a href="#top" class="brand">김하경<span class="mbti">INFP</span></a>
     <div class="nav-links">
       <a href="#about" class="hide-sm">소개</a>
-      <a href="#work">하는 일</a>
+      <a href="#work">담당 업무</a>
       <a href="#journey" class="hide-sm">여정</a>
       <a href="#skills" class="hide-sm">기술</a>
       <a href="#career" class="hide-sm">경력</a>
@@ -387,24 +426,24 @@
       <header class="hero">
         <div class="eyebrow">백엔드 · 데이터 엔지니어</div>
         <h1>김하경</h1>
-        <p class="tagline">공장에서 6년 반 일하고,<br>지금은 공장 데이터를 다룹니다.</p>
+        <p class="tagline">제조 현장 6년 6개월의 경험으로<br>설비 데이터를 다루는 개발자입니다.</p>
         <div class="cta">
-          <a href="#work" class="btn btn-primary">하는 일 보기</a>
+          <a href="#work" class="btn btn-primary">담당 업무 보기</a>
           <a href="https://github.com/kimhakyeng" class="btn btn-ghost" target="_blank" rel="noopener">GitHub ›</a>
         </div>
-        <div class="scroll-hint">아래로 내려보세요<span>⌄</span></div>
+        <div class="scroll-hint">아래로 스크롤해 주세요<span>⌄</span></div>
       </header>
-      <div class="cap3"><div class="k">제조 현장 · 금형 가공</div><h2>처음엔 선반을 돌렸습니다</h2><p>공고 기능반에서 3년, 졸업하고는 금형 공장에서 CNC선반을 잡았습니다.</p></div>
-      <div class="cap3"><div class="k">제조 현장 · SMT</div><h2>RAM 만드는 라인에 있었습니다</h2><p>RAM 생산 라인에서 SMT 설비 유지보수를 했습니다. 점검부터 수리까지 두루 맡았습니다.</p></div>
-      <div class="cap3"><div class="k">제조 현장 · 반도체 검사장비</div><h2>프로브카드를 고쳤습니다</h2><p>반도체 칩에 바늘을 대서 불량을 찾는 부품입니다. 고객사 대응과 수리를 3년 했습니다.</p></div>
-      <div class="cap3"><div class="k">개발 · 스마트팩토리와 AI 비전</div><h2>그러다 직접 만들게 됐습니다</h2><p>공장에서 쓰는 MES를 개발했습니다. 요즘은 사진으로 불량을 가려내는 일도 합니다.</p></div>
-      <div class="cap3"><div class="k">디엘정보기술 · Teresa-MQ</div><h2>지금은 설비 데이터를 모읍니다</h2><p>설비마다 통신 방식이 다 다릅니다. 그걸 받아서 한곳에 쌓는 Teresa-MQ를 만들고 있습니다.</p></div>
-      <div class="cap3"><div class="k">디엘정보기술 · AAS와 디지털 트윈</div><h2>물류로봇도 다룹니다</h2><p>로봇과 부품 정보를 AAS라는 국제 표준으로 정리하고, 움직이는 모습을 3D 화면에 띄웁니다.</p></div>
+      <div class="cap3"><div class="k">제조 현장 · 금형 가공</div><h2>CNC선반 금형 가공</h2><p>공업고등학교 기능반에서 3년간 CNC선반을 익혔고, 졸업 후 금형 가공 업무를 담당했습니다.</p></div>
+      <div class="cap3"><div class="k">제조 현장 · SMT</div><h2>RAM 생산 라인 설비 유지보수</h2><p>RAM 모듈을 생산하는 SMT 라인에서 설비 유지보수를 담당했습니다.</p></div>
+      <div class="cap3"><div class="k">제조 현장 · 반도체 웨이퍼 검사</div><h2>ProbeCard 유지보수</h2><p>SK하이닉스 사내에서 근무하며 ProbeCard 유지보수와 CS 업무를 담당했습니다. ProbeCard는 웨이퍼의 칩을 전기적으로 검사할 때 쓰는 핵심 부품입니다.</p></div>
+      <div class="cap3"><div class="k">개발 · 스마트팩토리와 AI 비전</div><h2>MES 개발과 AI 비전 검사</h2><p>스마트공장 MES를 개발했으며, 현재는 이미지 기반 불량 판정 업무도 수행하고 있습니다.</p></div>
+      <div class="cap3"><div class="k">디엘정보기술 · Teresa-MQ</div><h2>설비 데이터 수집 플랫폼 개발</h2><p>통신 방식이 서로 다른 설비의 데이터를 수집해 저장하는 Teresa-MQ의 백엔드를 개발하고 있습니다.</p></div>
+      <div class="cap3"><div class="k">디엘정보기술 · AAS와 디지털 트윈</div><h2>물류로봇 데이터 표준화와 관제</h2><p>로봇과 부품 정보를 국제 표준인 AAS로 정리하고, 로봇의 위치와 상태를 3D 화면으로 제공합니다.</p></div>
       <div class="rail3" aria-label="장면 이동">
         <button type="button" aria-label="시작"><span>시작</span></button>
         <button type="button" aria-label="CNC 선반"><span>CNC 선반</span></button>
         <button type="button" aria-label="SMT · RAM"><span>SMT · RAM</span></button>
-        <button type="button" aria-label="프로브카드"><span>프로브카드</span></button>
+        <button type="button" aria-label="ProbeCard"><span>ProbeCard</span></button>
         <button type="button" aria-label="AI 비전"><span>AI 비전</span></button>
         <button type="button" aria-label="Teresa-MQ"><span>Teresa-MQ</span></button>
         <button type="button" aria-label="AAS"><span>AAS</span></button>
@@ -415,14 +454,20 @@
   <!-- ===================== 소개 ===================== -->
   <section id="about">
     <div class="wrap">
-      <p class="about-lede reveal">조용한 편이고,<br>한번 시작하면 <em>오래 합니다</em>.</p>
-      <p class="about-sub reveal">학교는 개근했습니다. 복싱은 이긴 날보다 진 날이 많았는데, 그래도 다음 대회에 또 나갔습니다. 요즘은 달리기를 합니다.</p>
-      <p class="about-sub reveal" style="margin-top:18px">일할 때는 먼저 가서 봅니다. 설비 옆에서 쓰는 사람 얘기를 듣다 보면 뭘 만들어야 할지 보입니다. 공장에서 일해 본 덕분에 그 얘기를 알아듣는 게 제 장점입니다.</p>
-      <div class="stats">
-        <div class="stat reveal"><div class="num">10<span style="font-size:.55em">년 4개월</span></div><div class="lab">총 경력</div></div>
-        <div class="stat reveal"><div class="num">6<span style="font-size:.55em">년 6개월</span></div><div class="lab">제조 현장</div></div>
-        <div class="stat reveal"><div class="num">4<span style="font-size:.55em">년차</span></div><div class="lab">백엔드 · 데이터</div></div>
-        <div class="stat reveal"><div class="num">3<span style="font-size:.55em">개</span></div><div class="lab">보유 자격증</div></div>
+      <p class="about-lede reveal">차분하게,<br>맡은 일은 <em>끝까지</em> 합니다.</p>
+      <p class="about-sub reveal">고등학교 3년 동안 개근하며 기능반 활동을 이어갔고, 방학에도 매일 등교해 선반 기술을 익혔습니다. 성적이 뛰어난 편은 아니었지만, 배움을 이어가고자 일과 병행하며 방송통신대학교에서 공부해 졸업을 앞두고 있습니다.</p>
+      <p class="about-sub reveal" style="margin-top:18px">소심한 성격을 극복하고자 복싱을 시작했습니다. 이긴 경기보다 진 경기가 많았지만 꾸준히 출전하면서, 새로운 일에도 도전하는 성격으로 바뀌었습니다.</p>
+      <p class="about-sub reveal" style="margin-top:18px">개발을 시작하기 전에 현장을 먼저 확인하고, 실제 사용자의 의견을 듣습니다. 제조 현장에서 근무한 경험이 있어 현장의 요구를 정확히 이해하는 것이 강점입니다.</p>
+      <div class="car reveal" id="car">
+        <div class="car-top" aria-hidden="true"><span>제조 현장 <b>6년 6개월</b></span><span>개발 <b>4년차</b></span></div>
+        <div class="car-bar" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i><i class="gap"></i><i class="d"></i><i class="gap"></i><i class="e"></i></div>
+        <ol class="car-list">
+          <li class="a"><span>2015.08 – 2016.03</span><strong>CNC선반 금형 가공</strong><em>씨에스테크</em></li>
+          <li class="b"><span>2016.04 – 2018.12</span><strong>RAM 생산 라인 설비 유지보수</strong><em>태인</em></li>
+          <li class="c"><span>2018.12 – 2022.01</span><strong>ProbeCard 유지보수</strong><em>에이엠에스티 · SK하이닉스 사내 근무</em></li>
+          <li class="d"><span>2022.08 – 2023.12</span><strong>스마트공장 MES 개발</strong><em>휴먼시스템</em></li>
+          <li class="e"><span>2024.04 – 현재</span><strong>설비 데이터 플랫폼 개발</strong><em>디엘정보기술</em></li>
+        </ol>
       </div>
     </div>
   </section>
@@ -431,16 +476,16 @@
   <section id="work">
     <div class="wrap">
       <div class="sec-head reveal">
-        <h2>지금 하는 일</h2>
-        <p>디엘정보기술 빅데이터플랫폼팀에서 일합니다.</p>
+        <h2>담당 업무</h2>
+        <p>현재 디엘정보기술 빅데이터플랫폼팀에서 근무하고 있습니다.</p>
       </div>
       <div class="works">
         <div class="work reveal">
           <svg viewBox="0 0 300 180" aria-hidden="true"><path class="ln" d="M76 36C105 36 100 82 122 86"/><path class="fl" d="M76 36C105 36 100 82 122 86"/><path class="ln" d="M76 90H122"/><path class="fl" d="M76 90H122"/><path class="ln" d="M76 144C105 144 100 98 122 94"/><path class="fl" d="M76 144C105 144 100 98 122 94"/><path class="ln" d="M186 86C208 80 200 54 226 54"/><path class="fl" d="M186 86C208 80 200 54 226 54"/><path class="ln" d="M186 94C208 100 200 128 226 128"/><path class="fl" d="M186 94C208 100 200 128 226 128"/><rect class="bx" x="16" y="22" width="60" height="28" rx="7"/><text x="46.0" y="40.0" text-anchor="middle">설비</text><rect class="bx" x="16" y="76" width="60" height="28" rx="7"/><text x="46.0" y="94.0" text-anchor="middle">센서</text><rect class="bx" x="16" y="130" width="60" height="28" rx="7"/><text x="46.0" y="148.0" text-anchor="middle">PLC</text><rect class="bx" x="122" y="68" width="64" height="44" rx="7"/><text x="154.0" y="94.0" text-anchor="middle">카프카</text><rect class="bx" x="226" y="40" width="58" height="28" rx="7"/><text x="255.0" y="58.0" text-anchor="middle">DB</text><rect class="bx" x="226" y="114" width="58" height="28" rx="7"/><text x="255.0" y="132.0" text-anchor="middle">화면</text></svg>
           <div>
             <div class="ptag">데이터 수집 · Teresa-MQ</div>
-            <h3>설비 데이터 모으기</h3>
-            <p>공장 설비에서 나오는 값을 받아 카프카로 보내고 DB에 쌓습니다. 백엔드를 맡고 있습니다.</p>
+            <h3>설비 데이터 수집</h3>
+            <p>공장 설비의 데이터를 카프카로 수집해 DB에 적재하는 백엔드를 개발합니다.</p>
             <ul><li>MQTT, OPC UA, Modbus, PLC</li><li>물류로봇, 자동문과 승강기, 식품 포장 설비</li></ul>
           </div>
         </div>
@@ -448,8 +493,8 @@
           <svg viewBox="0 0 300 180" aria-hidden="true"><path class="ln" d="M96 90H118M118 38V142M118 38H140M118 90H140M118 142H140M210 38H228M210 142H228"/><rect class="bx" x="22" y="70" width="74" height="40" rx="7"/><text x="59.0" y="94.0" text-anchor="middle">로봇</text><g class="tn "><rect class="bx" x="140" y="22" width="70" height="32" rx="7"/><text x="175.0" y="42.0" text-anchor="middle">라이다</text><rect class="bx" x="228" y="24" width="54" height="28" rx="7"/><text x="255.0" y="42.0" text-anchor="middle">정보</text></g><g class="tn b"><rect class="bx" x="140" y="74" width="70" height="32" rx="7"/><text x="175.0" y="94.0" text-anchor="middle">배터리</text></g><g class="tn c"><rect class="bx" x="140" y="126" width="70" height="32" rx="7"/><text x="175.0" y="146.0" text-anchor="middle">바퀴</text><rect class="bx" x="228" y="128" width="54" height="28" rx="7"/><text x="255.0" y="146.0" text-anchor="middle">정비</text></g></svg>
           <div>
             <div class="ptag">표준 데이터 · AAS</div>
-            <h3>설비 정보를 표준으로 정리하기</h3>
-            <p>AAS는 설비의 사양, 부품, 정비 방법을 정해진 형식으로 적는 국제 표준입니다. 회사가 달라도 같은 방식으로 읽을 수 있습니다.</p>
+            <h3>설비 정보 표준화</h3>
+            <p>AAS는 설비의 사양, 부품, 정비 방법을 정해진 형식으로 기록하는 국제 표준입니다. 기업이 달라도 같은 방식으로 활용할 수 있습니다.</p>
             <ul><li>물류로봇 1대와 부품 30개 작성</li><li>부품 관계도, 검색 화면 개발</li></ul>
           </div>
         </div>
@@ -457,8 +502,8 @@
           <svg viewBox="0 0 300 180" aria-hidden="true"><path class="beam" d="M150 44L98 134H202Z" fill="#d3dd5d"/><rect class="bx" x="128" y="18" width="44" height="28" rx="6"/><circle cx="150" cy="46" r="7" fill="#d3dd5d"/><path class="ln" d="M0 138H300"/><g class="vb "><rect x="0" y="100" width="36" height="34" rx="4" fill="#7f9a72"/><rect x="-6" y="93" width="48" height="45" rx="3" fill="none" stroke="#d3dd5d" stroke-width="2"/><text x="18" y="86" text-anchor="middle" style="fill:#d3dd5d">양품</text></g><g class="vb b"><rect x="0" y="100" width="36" height="34" rx="4" fill="#7f9a72"/><rect x="-6" y="93" width="48" height="45" rx="3" fill="none" stroke="#d3dd5d" stroke-width="2"/><text x="18" y="86" text-anchor="middle" style="fill:#d3dd5d">양품</text></g><g class="vb c"><rect x="0" y="100" width="36" height="34" rx="4" fill="#9c5a3c"/><rect x="-6" y="93" width="48" height="45" rx="3" fill="none" stroke="#ff9a66" stroke-width="2"/><text x="18" y="86" text-anchor="middle" style="fill:#ff9a66">불량</text></g></svg>
           <div>
             <div class="ptag">품질 검사 · AI 비전</div>
-            <h3>사진으로 불량 찾기</h3>
-            <p>스크류 사진을 양품과 불량으로 나누고, 그걸로 검사 모델을 학습시킵니다.</p>
+            <h3>이미지 기반 불량 판정</h3>
+            <p>스크류 이미지를 양품과 불량으로 분류하고, 이를 바탕으로 검사 모델을 학습합니다.</p>
             <ul><li>나사산, 널링 표면 검사</li></ul>
           </div>
         </div>
@@ -466,8 +511,8 @@
           <svg viewBox="0 0 300 180" aria-hidden="true"><path class="ln" stroke-dasharray="3 7" d="M52 132V58Q52 44 66 44H234Q248 44 248 58V118Q248 132 234 132Z"/><rect class="bx" x="96" y="70" width="108" height="36" rx="7"/><text x="150.0" y="92.0" text-anchor="middle">3D 관제</text><g><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" path="M52 132V58Q52 44 66 44H234Q248 44 248 58V118Q248 132 234 132Z"/><circle r="19" fill="#d3dd5d" opacity=".18"/><rect x="-14" y="-10" width="28" height="20" rx="5" fill="#d3dd5d"/><rect x="5" y="-6" width="5" height="12" rx="2" fill="#263a2b"/></g></svg>
           <div>
             <div class="ptag">관제 · 디지털 트윈</div>
-            <h3>물류로봇 3D 화면</h3>
-            <p>공장 안을 다니는 로봇의 위치와 상태를 3D 화면에서 바로 볼 수 있게 했습니다.</p>
+            <h3>물류로봇 3D 관제</h3>
+            <p>공장 내 물류로봇의 위치와 상태를 3D 화면에 실시간으로 표시합니다.</p>
             <ul><li>층간 이동, 승강기와 자동문 상태 표시</li></ul>
           </div>
         </div>
@@ -497,35 +542,27 @@
         <div class="stop">
           <div class="side">
             <div class="place">STOP 01 · 청주공업고등학교</div>
-            <h3>졸업하고 바로 공장으로</h3>
-            <p>방학에도 나와서 선반을 돌렸습니다. 졸업 후 금형, SMT, 반도체 검사 쪽에서 6년 반을 일했습니다.</p>
+            <h3>제조 현장 입문</h3>
+            <p>3년간 개근하며 기능반에서 CNC선반을 익히고 지방기능경기대회에 출전했습니다. 졸업 후 금형 가공, SMT 설비 유지보수, SK하이닉스 사내 ProbeCard 유지보수로 6년 6개월간 근무했습니다.</p>
             <div class="tags"><span>기능반 3년</span><span>기능경기대회</span><span>제조 현장 6년 6개월</span></div>
           </div>
           <div class="pin"><div class="dot"></div><div class="yr">2013 — 2016</div></div>
           <div class="shots r">
-            <figure class="shot sq" style="--rot:2.2deg"><img src="images/01-highschool.jpg" alt="고등학교 졸업" loading="lazy"><figcaption class="cap">기능반 3년의 끝</figcaption></figure>
+            <figure class="shot sq" style="--rot:2.2deg"><img src="images/01-highschool.jpg" alt="고등학교 졸업" loading="lazy"><figcaption class="cap">고등학교 졸업식</figcaption></figure>
           </div>
         </div>
 
         <!-- STOP 02 · 충북대 교육과정 수료 -->
-        <div class="stop hs">
-          <div class="shots  h">
-            <div class="hstick">
-            <div class="hwin"><div class="htrack">
+        <div class="stop">
+          <div class="shots">
             <figure class="shot wide" style="--rot:-2deg"><img src="images/02-cbnu-demo.jpg" alt="개발자 양성과정 수료" loading="lazy"><figcaption class="cap">양성과정 프로젝트 발표회 · 수료</figcaption></figure>
-            <figure class="shot tall" style="--rot:2.2deg"><img src="images/03-littleduck.jpg" alt="자동주행 스마트 캐리어 프로젝트" loading="lazy"><figcaption class="cap">주인을 따라오는 캐리어</figcaption></figure>
-            <figure class="shot tall" style="--rot:-1.4deg"><img src="images/04-health.jpg" alt="자세 교정 트레이닝 시스템 프로젝트" loading="lazy"><figcaption class="cap">자세를 잡아주는 트레이닝 시스템</figcaption></figure>
-            </div></div>
-            <div class="hbar"><i></i></div>
-            <div class="hhint">스크롤하면 사진이 옆으로 넘어갑니다 →</div>
-            </div>
           </div>
           <div class="pin"><div class="dot"></div><div class="yr">2022.02 — 07</div></div>
           <div class="side r">
             <div class="place">STOP 02 · 충북대학교 공동훈련센터</div>
-            <h3>개발을 처음 배웠습니다</h3>
-            <p>양성과정에서 웹, 앱, DB를 배웠습니다. 팀으로 따라오는 캐리어와 운동 자세를 봐주는 시스템을 만들었습니다.</p>
-            <div class="tags"><span>OpenCV</span><span>라즈베리파이</span><span>아두이노</span><span>Android</span><span>Unity</span></div>
+            <h3>개발자 양성과정 수료</h3>
+            <p>6개월간 IoT 개발자 양성과정에서 웹, 앱, DB를 학습하고 수료했습니다.</p>
+            <div class="tags"><span>웹</span><span>앱</span><span>DB</span><span>스프링 MVC</span></div>
           </div>
         </div>
 
@@ -533,16 +570,16 @@
         <div class="stop hs">
           <div class="side">
             <div class="place">STOP 03 · 수료 프로젝트</div>
-            <h3>물고기 키우는 시스템</h3>
-            <p>센서 배선부터 서버, 앱까지 만들어 봤습니다. 서툴렀지만 끝까지 연결해 본 첫 프로젝트입니다.</p>
+            <h3>스마트 양식 모니터링 시스템</h3>
+            <p>어류 활동량과 환경 데이터를 수집하는 시스템입니다. 센서 배선과 물리 환경 구성, 서버 연동을 담당했습니다.</p>
             <div class="tags"><span>센서 연동</span><span>객체 검출</span><span>서버 연동</span></div>
           </div>
           <div class="pin"><div class="dot"></div><div class="yr">2022</div></div>
           <div class="shots r h">
             <div class="hstick">
             <div class="hwin"><div class="htrack">
-            <figure class="shot wide" style="--rot:1.8deg"><img src="images/05-fishrium-hw.jpg" alt="센서·서버 연동 구성" loading="lazy"><figcaption class="cap">센서 배선부터 직접</figcaption></figure>
-            <figure class="shot tall" style="--rot:-2.4deg"><img src="images/06-fishrium-app.jpg" alt="모니터링 화면" loading="lazy"><figcaption class="cap">수집한 데이터를 보는 화면</figcaption></figure>
+            <figure class="shot wide" style="--rot:1.8deg"><img src="images/05-fishrium-hw.jpg" alt="센서·서버 연동 구성" loading="lazy"><figcaption class="cap">센서 배선 및 물리 환경 구성</figcaption></figure>
+            <figure class="shot tall" style="--rot:-2.4deg"><img src="images/06-fishrium-app.jpg" alt="모니터링 화면" loading="lazy"><figcaption class="cap">데이터 모니터링 화면</figcaption></figure>
             </div></div>
             <div class="hbar"><i></i></div>
             <div class="hhint">스크롤하면 사진이 옆으로 넘어갑니다 →</div>
@@ -555,8 +592,8 @@
           <div class="shots  h">
             <div class="hstick">
             <div class="hwin"><div class="htrack">
-            <figure class="shot wide" style="--rot:-1.8deg"><img src="images/09-site-warehouse.jpg" alt="스마트팩토리 구축 현장" loading="lazy"><figcaption class="cap">자재가 쌓이는 자리</figcaption></figure>
-            <figure class="shot tall" style="--rot:2.2deg"><img src="images/10-site-plant.jpg" alt="생산 설비 확인" loading="lazy"><figcaption class="cap">설비가 돌아가는 자리</figcaption></figure>
+            <figure class="shot wide" style="--rot:-1.8deg"><img src="images/09-site-warehouse.jpg" alt="스마트팩토리 구축 현장" loading="lazy"><figcaption class="cap">자재 창고 현장 실사</figcaption></figure>
+            <figure class="shot tall" style="--rot:2.2deg"><img src="images/10-site-plant.jpg" alt="생산 설비 확인" loading="lazy"><figcaption class="cap">생산 설비 현장 실사</figcaption></figure>
             <figure class="shot wide" style="--rot:-1.4deg"><img src="images/07-mes-monitor.jpg" alt="MES 생산 모니터링 화면" loading="lazy"><figcaption class="cap">생산 모니터링 — 진행률·출하·자재</figcaption></figure>
             <figure class="shot wide" style="--rot:1.6deg"><img src="images/08-mes-menu.jpg" alt="MES 계획 화면" loading="lazy"><figcaption class="cap">계획 수립 화면</figcaption></figure>
             </div></div>
@@ -567,8 +604,8 @@
           <div class="pin"><div class="dot"></div><div class="yr">2022 — 2023</div></div>
           <div class="side r">
             <div class="place">STOP 04 · 스마트팩토리 구축</div>
-            <h3>공장에서 쓸 MES</h3>
-            <p>창고와 설비부터 돌아보고 시작했습니다. 생산 계획부터 출하, 결산까지 C#과 MSSQL로 만들었습니다.</p>
+            <h3>스마트공장 MES 개발</h3>
+            <p>현장 실사를 거쳐 생산 계획부터 출하, 결산까지 관리하는 MES를 C#과 MSSQL로 개발했습니다.</p>
             <div class="tags"><span>C#</span><span>MSSQL</span><span>WinForm</span><span>현장 실사</span></div>
           </div>
         </div>
@@ -577,8 +614,8 @@
         <div class="stop">
           <div class="side">
             <div class="place">STOP 05 · 디엘정보기술</div>
-            <h3>지금 회사</h3>
-            <p>Teresa-MQ 백엔드를 맡고 있고, AAS와 물류로봇 관제도 같이 합니다.</p>
+            <h3>설비 데이터 플랫폼 개발</h3>
+            <p>Teresa-MQ 백엔드 개발을 담당하며, AAS 표준화와 물류로봇 관제 업무를 함께 수행하고 있습니다.</p>
             <div class="tags"><span>카프카</span><span>Debezium CDC</span><span>스프링 부트</span><span>아파치 카멜</span><span>Docker</span></div>
           </div>
           <div class="pin"><div class="dot"></div><div class="yr">2024 — 현재</div></div>
@@ -592,9 +629,9 @@
           <div class="shots  h">
             <div class="hstick">
             <div class="hwin"><div class="htrack">
-            <figure class="shot wide" style="--rot:-2.2deg"><img src="images/12-boxing-match.jpg" alt="복싱 시합" loading="lazy"><figcaption class="cap">링 위에서</figcaption></figure>
+            <figure class="shot wide" style="--rot:-2.2deg"><img src="images/12-boxing-match.jpg" alt="복싱 시합" loading="lazy"><figcaption class="cap">복싱 대회 출전</figcaption></figure>
             <figure class="shot wide" style="--rot:1.8deg"><img src="images/13-boxing-team.jpg" alt="복싱 대회" loading="lazy"><figcaption class="cap">생활체육 복싱대회</figcaption></figure>
-            <figure class="shot tall" style="--rot:-1.6deg"><img src="images/14-running.jpg" alt="러닝" loading="lazy"><figcaption class="cap">지금은 달린다</figcaption></figure>
+            <figure class="shot tall" style="--rot:-1.6deg"><img src="images/14-running.jpg" alt="러닝" loading="lazy"><figcaption class="cap">러닝</figcaption></figure>
             </div></div>
             <div class="hbar"><i></i></div>
             <div class="hhint">스크롤하면 사진이 옆으로 넘어갑니다 →</div>
@@ -602,9 +639,9 @@
           </div>
           <div class="pin"><div class="dot"></div><div class="yr">2021 — 현재</div></div>
           <div class="side r">
-            <div class="place">STOP 06 · 일 말고 하는 것</div>
-            <h3>복싱, 그리고 달리기</h3>
-            <p>2021년부터 2년 반 정도 생활체육 대회에 나갔습니다. 많이 졌지만 재미있었습니다.</p>
+            <div class="place">STOP 06 · 업무 외 활동</div>
+            <h3>생활체육 복싱과 러닝</h3>
+            <p>소심한 성격을 극복하고자 복싱을 시작해 2021년부터 2023년까지 생활체육 대회에 출전했습니다. 현재는 러닝을 꾸준히 이어가고 있습니다.</p>
             <div class="tags"><span>생활체육 복싱</span><span>러닝</span><span>개근</span></div>
           </div>
         </div>
@@ -620,12 +657,12 @@
         <div class="kicker">Skills</div>
         <h2>기술</h2>
       </div>
-      <div class="skill-grid">
-        <div class="skill reveal"><h3><span class="ic"></span>데이터 파이프라인</h3><p>카프카 · Debezium CDC · 아파치 카멜</p></div>
-        <div class="skill reveal"><h3><span class="ic"></span>설비 연동</h3><p>MQTT · OPC UA · Modbus · PLC · 센서 배선</p></div>
-        <div class="skill reveal"><h3><span class="ic"></span>백엔드</h3><p>스프링 부트 · C# · MSSQL · REST API · Docker</p></div>
-        <div class="skill reveal"><h3><span class="ic"></span>비전 · 임베디드</h3><p>OpenCV · 라즈베리파이 · 아두이노 · Unity</p></div>
-      </div>
+      <dl class="sk reveal">
+        <div><dt>데이터 파이프라인</dt><dd><span>카프카</span><span>Debezium CDC</span><span>아파치 카멜</span></dd></div>
+        <div><dt>설비 연동</dt><dd><span>MQTT</span><span>OPC UA</span><span>Modbus</span><span>PLC</span><span>센서 배선</span></dd></div>
+        <div><dt>백엔드</dt><dd><span>스프링 부트</span><span>C#</span><span>MSSQL</span><span>REST API</span><span>Docker</span></dd></div>
+        <div><dt>비전과 3D</dt><dd><span>표면 검사 모델 학습</span><span>Unity 3D 관제</span></dd></div>
+      </dl>
     </div>
   </section>
 
@@ -634,7 +671,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <h2>스마트공장 MES 구축</h2>
-        <p>지원사업으로 들어간 공장들입니다.<br>현장 설치부터 개발까지 했습니다.</p>
+        <p>스마트공장 지원사업에 참여해<br>현장 환경 구성과 개발을 담당했습니다.</p>
       </div>
       <ul class="mes reveal">
         <li>통합 생산관리 시스템 고도화</li>
@@ -677,8 +714,8 @@
   <!-- ===================== 연락 ===================== -->
   <section id="contact">
     <div class="contact reveal">
-      <h2>읽어주셔서 고맙습니다.</h2>
-      <p>코드는 GitHub에 있습니다.</p>
+      <h2>읽어주셔서 감사합니다.</h2>
+      <p>작업한 코드는 GitHub에서 확인하실 수 있습니다.</p>
       <div class="cta">
         <a href="https://github.com/kimhakyeng" class="btn btn-white" target="_blank" rel="noopener">GitHub</a>
         <a href="https://github.com/kimhakyeng?tab=repositories" class="btn btn-line" target="_blank" rel="noopener">Repositories ›</a>
@@ -711,14 +748,14 @@
     <button class="g-close" id="closeGame" aria-label="닫기">×</button>
     <div class="g-screen" id="gStart">
       <h2>🍃 나뭇잎 피하기</h2>
-      <p>떨어지는 나뭇잎을 피하세요.<br>마우스(또는 손가락)를 움직여 새싹을 옮기고,<br>방향키 ← → 로도 움직일 수 있어요.</p>
+      <p>떨어지는 나뭇잎을 피해 주세요.<br>마우스(또는 손가락)를 움직여 새싹을 옮기고,<br>방향키 ← → 로도 움직이실 수 있습니다.</p>
       <button class="g-play" id="gPlayBtn">시작하기</button>
     </div>
     <div class="g-screen hide" id="gOver">
-      <h2>아쉬워요!</h2>
+      <h2>수고하셨습니다</h2>
       <p>버틴 시간</p>
       <div class="big-score"><span id="gFinal">0</span><span style="font-size:.4em">점</span></div>
-      <p id="gMsg">조용히, 그러나 끝까지. 다시 도전!</p>
+      <p id="gMsg">다시 한번 도전해 보시겠습니까?</p>
       <button class="g-play" id="gRetryBtn">다시 하기</button>
     </div>
   </div>
@@ -1034,9 +1071,9 @@
       running=false;cancelAnimationFrame(raf);
       const final=Math.floor(score/6);finalEl.textContent=final;
       if(final>best){best=final;try{localStorage.setItem('leafBest',best);}catch(e){}
-        bestEl.textContent=best;msgEl.textContent='🎉 최고 기록 경신! 멋져요.';}
+        bestEl.textContent=best;msgEl.textContent='🎉 최고 기록을 경신하셨습니다.';}
       else{bestEl.textContent=best;
-        const lines=['조용히, 그러나 끝까지. 다시 도전!','느려도 괜찮아, 멈추지만 않으면 돼.','한 번 더 가볼까요?','집중! 이번엔 더 멀리.'];
+        const lines=['다시 한번 도전해 보시겠습니까?','천천히 하셔도 괜찮습니다.','한 번 더 도전해 보시겠습니까?','다음에는 더 좋은 기록을 응원합니다.'];
         msgEl.textContent=lines[(Math.random()*lines.length)|0];}
       overScreen.classList.remove('hide');
     }
