@@ -3,6 +3,7 @@
 > 홈페이지와 이력서에 사용하는 내용을 모아 둔 참조용 문서입니다. 최종 정리일: 2026-12-28
 
 - 홈페이지: https://kimhakyeng.github.io
+- 프로젝트 모음: https://kimhakyeng.github.io/projects.html
 - GitHub: https://github.com/kimhakyeng
 
 ## 한 줄 소개
