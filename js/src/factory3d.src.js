@@ -324,10 +324,14 @@ const where=()=>{const r=root.getBoundingClientRect(),h=root.offsetHeight-innerH
 dots.forEach((d,i)=>d.addEventListener('click',()=>{const h=root.offsetHeight-innerHeight;scrollTo({top:root.offsetTop+h*i/(N-1),behavior:still?'auto':'smooth'})}));
 addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1},{passive:true});
 addEventListener('resize',()=>{size();old=-1});size();
-let at=where(),prev=performance.now(),time=0,old=-1,slow=0,cnt=0;
+let at=where(),prev=performance.now(),time=0,old=-1,slow=0,cnt=0,was=0,fixed=false;
 function loop(now){requestAnimationFrame(loop);const raw=now-prev,dt=Math.min(.05,raw/1e3);prev=now;if(root.getBoundingClientRect().bottom<0||document.hidden)return;
- /* 느린 기기에서는 해상도를 낮추고, 그래도 느리면 그림자 갱신을 줄인다 */
- if(!still&&raw<400){slow+=raw;if(++cnt===45){const avg=slow/cnt;if(avg>30&&quality>.55){quality=Math.max(.55,quality-.15);size()}else if(avg>34)gl.shadowMap.autoUpdate=false;slow=cnt=0}}
+ /* 느린 기기에서는 해상도를 낮추고, 그래도 느리면 그림자 갱신을 줄인다.
+    낮춰도 빨라지지 않으면 화면 쪽 속도 제한이므로 원래 화질로 되돌리고 그만둔다 */
+ if(!still&&!fixed&&raw<400){slow+=raw;if(++cnt===45){const avg=slow/cnt;slow=cnt=0;
+  if(was&&avg>was*.92){quality=1;gl.shadowMap.autoUpdate=true;fixed=true;size()}
+  else if(avg>40){was=avg;if(quality>.6){quality-=.2;size()}else if(gl.shadowMap.autoUpdate)gl.shadowMap.autoUpdate=false;else fixed=true}
+  else was=0}}
  if(!gl.shadowMap.autoUpdate&&!(frame++%4))gl.shadowMap.needsUpdate=true;
  const to=where();at+=(to-at)*(still?1:1-Math.exp(-dt*7));if(Math.abs(to-at)<5e-4)at=to;if(!still)time+=dt;else if(at===old)return;old=at;draw(at,still?3.4:time)}
 let frame=0;
