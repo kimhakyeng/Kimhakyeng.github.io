@@ -195,7 +195,7 @@ class Tower{
   if(this.state==='over'&&this.t-this.tover>1){const p=this.b[N-1],q=sm((this.t-this.tover-1)/.5);g.globalAlpha=q;this.finial(p.x,N+(1-q)*1.6,1.05);g.globalAlpha=1;}
   this.fx=this.fx.filter(f=>this.t-f.t<.8);for(const f of this.fx){const a=(this.t-f.t)/.8,X=this.w/2+f.x*s,Yt=this.Y(f.y),r=(f.w/2+.5+out3(a)*.9)*s;const L=g.createLinearGradient(X-r,0,X+r,0);L.addColorStop(0,'rgba(255,214,120,0)');L.addColorStop(.5,`rgba(255,232,170,${(1-a)*.95})`);L.addColorStop(1,'rgba(255,214,120,0)');g.fillStyle=L;g.fillRect(X-r,Yt-s*.05*(1-a)-1,r*2,s*.1*(1-a)+2);
    for(let i=0;i<14;i++){const v=seed(i+f.y*9)*6.28,d=(.3+seed(i+f.y*5)*.9)*out3(a)*s;g.globalAlpha=(1-a)*.9;g.fillStyle='#ffdf9a';g.beginPath();g.arc(X+(i%2?1:-1)*f.w/2*s+Math.cos(v)*d,Yt+Math.sin(v)*d*.7,s*.035+.6,0,7);g.fill();}g.globalAlpha=1;
-   if(!this.o.demo&&f===this.fx[this.fx.length-1]){g.globalAlpha=1-a*a;g.fillStyle='#ffeec2';g.font='700 '+Math.round(clamp(s*.5,16,26))+'px '+SANS;g.textAlign='center';g.fillText(f.n>1?f.n+'번 연속 정확합니다':'정확합니다',this.w/2,this.Y(f.y+3.1)-a*16);g.globalAlpha=1;}}}
+   if(!this.o.demo&&f===this.fx[this.fx.length-1]){g.globalAlpha=1-a*a;g.fillStyle='#ffeec2';g.font='700 '+Math.round(clamp(s*.5,16,26))+'px '+SANS;g.textAlign='center';g.fillText(f.n>1?f.n+'번 연속 딱 맞았습니다':'딱 맞았습니다',this.w/2,this.Y(f.y+3.1)-a*16);g.globalAlpha=1;}}}
 }
 
 /* ---------- 반복 실행 ---------- */
@@ -218,7 +218,7 @@ if(qs){qc.addEventListener('pointermove',e=>{const r=qc.getBoundingClientRect(),
  $('quoteNext').addEventListener('click',()=>{qs.classList.add('used');Q.random();});$('closeQuotes').addEventListener('click',closeQ);}
 const gs=$('gameStage'),gc=$('gameCanvas');let best=0;try{best=+localStorage.getItem('towerBest')||0;}catch(e){}
 const showBest=()=>{$('gBest').textContent=best+'층';};
-function openT(b){open(gs,b);if(!T)T=new Tower(gc,{onScore:n=>{$('gScore').textContent=n;gs.classList.toggle('learn',n<3);},onOver:n=>{const nb=n>best;if(nb){best=n;try{localStorage.setItem('towerBest',n);}catch(e){}}showBest();$('gFinal').textContent=n+'층까지 쌓으셨습니다';$('gMsg').textContent=nb&&n>0?'최고 기록을 경신하셨습니다.':'최고 기록은 '+best+'층입니다.';setTimeout(()=>{if(T.state==='over'){$('gOver').hidden=false;gs.classList.add('ended');}},900);}});T.size();T._b=null;T.reset();$('gScore').textContent='0';showBest();$('gStart').hidden=false;$('gOver').hidden=true;gs.classList.remove('playing','ended');play(T);}
+function openT(b){open(gs,b);if(!T)T=new Tower(gc,{onScore:n=>{$('gScore').textContent=n;gs.classList.toggle('learn',n<3);},onOver:n=>{const nb=n>best;if(nb){best=n;try{localStorage.setItem('towerBest',n);}catch(e){}}showBest();$('gFinal').textContent=n+'층까지 쌓았습니다';$('gMsg').textContent=nb&&n>0?'최고 기록을 새로 세웠습니다.':'최고 기록은 '+best+'층입니다.';setTimeout(()=>{if(T.state==='over'){$('gOver').hidden=false;gs.classList.add('ended');}},900);}});T.size();T._b=null;T.reset();$('gScore').textContent='0';showBest();$('gStart').hidden=false;$('gOver').hidden=true;gs.classList.remove('playing','ended');play(T);}
 function startT(){$('gStart').hidden=true;$('gOver').hidden=true;gs.classList.remove('ended');gs.classList.add('playing','learn');$('gScore').textContent='0';T._b=null;T.start();gs.focus({preventScroll:true});}
 function closeT(){stop(T);shut(gs);}
 function act(){if(T.state==='play')T.place();else if(T.state==='ready')startT();else if(T.t-T.tover>1)startT();}
